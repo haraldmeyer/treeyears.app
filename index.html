@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tree Years</title>
 <meta name="description" content="Tree Years: plant a tree, look in once a day, and watch it grow for years.">
+<meta name="apple-itunes-app" content="app-id=6827471173">
 
 <style>
 :root {
@@ -39,22 +40,25 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 18px; padding-block: 20p
 .draft { background: #8A1C1C; color: #FFFFFF; text-align: center; padding: 8px; font-weight: 600; }
 .hero { position: relative; background: var(--field); color: var(--field-text); }
 /* The scene keeps its proportions, so the tree is never cut, and fades into the field on wide screens. */
-.hero img { display: block; width: 100%; max-width: 980px; max-height: 70vh; margin: 0 auto; aspect-ratio: 7 / 5;
+.hero > img { display: block; width: 100%; max-width: 980px; max-height: 70vh; margin: 0 auto; aspect-ratio: 7 / 5;
   object-fit: cover; object-position: 50% 76%; }
 @media (min-width: 980px) {
-  .hero img { -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+  .hero > img { -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
     mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent); }
 }
 .hero .wrap { padding-block: 8px 36px; }
 .hero h1 { font-size: clamp(44px, 9vw, 64px); font-weight: 300; margin: 0 0 12px; }
 .hero h1 em { font-weight: 300; }
 .hero p { font-size: 20px; color: #B9C0B2; margin: 0; }
+.hero .store { display: inline-block; margin-top: 24px; }
+.hero .store img { display: block; width: auto; height: 50px; }
+.fineprint { font-size: 13px; color: var(--secondary); margin-top: 48px; }
 </style>
 </head>
 <body>
 
 
-<section class="hero"><img src="./start.jpg" alt=""><div class="wrap"><h1>Tree <em>Years</em></h1><p>Plant a tree, look in once a day, and watch it grow for years: through dry summers, late frosts and long winters.</p></div></section>
+<section class="hero"><img src="./start.jpg" alt=""><div class="wrap"><h1>Tree <em>Years</em></h1><p>Plant a tree, look in once a day, and watch it grow for years: through dry summers, late frosts and long winters.</p><a class="store" href="https://apps.apple.com/app/id6827471173"><img src="./app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a></div></section>
 <main><div class="wrap">
 <h2>One day, one year</h2>
 <p>Every real day is a year in your tree's life. When you look in, the year since your last visit plays out: leaves come and fall, roots reach for water, the trunk grows a ring.</p>
@@ -66,7 +70,8 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 18px; padding-block: 20p
 <p>VoiceOver describes every part of the tree, from the crown to the soil, and says what changed after each visit. The app follows larger text, dark mode, increased contrast and reduced motion, and never relies on colour alone.</p>
 <h2>Calm and private</h2>
 <p>No account, no ads, no tracking. Your trees stay on your iPhone.</p>
-<p>Coming to the App Store, for iPhone.</p>
+<p>Free on the <a href="https://apps.apple.com/app/id6827471173">App Store</a>, for iPhone.</p>
+<p class="fineprint">Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
 </div></main>
 <footer><div class="wrap"><a href="./support/">Support</a> <a href="./privacy/">Privacy</a> <a href="./datenschutz/">Datenschutz</a> <a href="./imprint/">Imprint</a> <a href="./impressum/">Impressum</a> <a href="./licences/">Licences</a></div></footer>
 </body>

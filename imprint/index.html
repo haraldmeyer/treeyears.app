@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Imprint · Tree Years</title>
 <meta name="description" content="Tree Years: plant a tree, look in once a day, and watch it grow for years.">
+<meta name="apple-itunes-app" content="app-id=6827471173">
 
 <style>
 :root {
@@ -39,16 +40,19 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 18px; padding-block: 20p
 .draft { background: #8A1C1C; color: #FFFFFF; text-align: center; padding: 8px; font-weight: 600; }
 .hero { position: relative; background: var(--field); color: var(--field-text); }
 /* The scene keeps its proportions, so the tree is never cut, and fades into the field on wide screens. */
-.hero img { display: block; width: 100%; max-width: 980px; max-height: 70vh; margin: 0 auto; aspect-ratio: 7 / 5;
+.hero > img { display: block; width: 100%; max-width: 980px; max-height: 70vh; margin: 0 auto; aspect-ratio: 7 / 5;
   object-fit: cover; object-position: 50% 76%; }
 @media (min-width: 980px) {
-  .hero img { -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+  .hero > img { -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
     mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent); }
 }
 .hero .wrap { padding-block: 8px 36px; }
 .hero h1 { font-size: clamp(44px, 9vw, 64px); font-weight: 300; margin: 0 0 12px; }
 .hero h1 em { font-weight: 300; }
 .hero p { font-size: 20px; color: #B9C0B2; margin: 0; }
+.hero .store { display: inline-block; margin-top: 24px; }
+.hero .store img { display: block; width: auto; height: 50px; }
+.fineprint { font-size: 13px; color: var(--secondary); margin-top: 48px; }
 </style>
 </head>
 <body>
@@ -62,6 +66,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 18px; padding-block: 20p
 <p>Harald Meyer<br>Karl-Heine-Str. 109<br>04229 Leipzig<br>Germany</p>
 <h2>Contact</h2>
 <p>Email: <a href="mailto:harald.meyer@gmail.com">harald.meyer@gmail.com</a><br>Phone: <a href="tel:+4915118821526">+49 151 188 21 526</a></p>
+
 </div></main>
 <footer><div class="wrap"><a href="../support/">Support</a> <a href="../privacy/">Privacy</a> <a href="../datenschutz/">Datenschutz</a> <a href="../imprint/">Imprint</a> <a href="../impressum/">Impressum</a> <a href="../licences/">Licences</a></div></footer>
 </body>
